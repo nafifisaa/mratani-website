@@ -2,13 +2,13 @@
 
 @section('content')
 <!-- Hero Section -->
-<section id="home" class="min-h-screen flex items-center justify-center text-white relative overflow-hidden" style="background: linear-gradient(135deg, rgba(34, 197, 94, 0.8) 0%, rgba(22, 163, 74, 0.9) 100%), url('{{ asset("assets/bg.jpg") }}') center/cover no-repeat;">
+<section id="home" class="min-h-screen flex items-center justify-center text-white relative overflow-hidden" style="background: linear-gradient(135deg, rgba(34, 197, 94, 0.8) 0%, rgba(22, 163, 74, 0.9) 100%), url('{{ asset("assets/landing.jpeg") }}') center/cover no-repeat;">
     <div class="absolute inset-0 bg-black/20"></div>
 
     <!-- Floating Elements -->
     <div class="absolute top-20 left-10 text-4xl animate-bounce opacity-20">🌱</div>
     <div class="absolute top-40 right-20 text-3xl animate-bounce opacity-30 delay-1000">🌿</div>
-    <div class="absolute bottom-40 left-20 text-5xl animate-bounce opacity-25" style="animation-delay: 2s;">🌾</div>
+    
 
     <div class="relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto my-8">
         <!-- Main Title -->
